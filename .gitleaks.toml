@@ -1,0 +1,15 @@
+# Gitleaks config for Pluxee-MoneyMoney.
+# Extends defaults; only documented public SPA keys / fixture site keys are allowlisted.
+
+title = "Pluxee-MoneyMoney"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Public Pluxee SPA APIM key and hCaptcha siteKey from live/fixture HTML (not private secrets)"
+regexTarget = "match"
+regexes = [
+  '''(?i)f2b9fb99716f43a38b01867a0aeaf687''',
+  '''(?i)b0fdbea0-b123-42f6-b521-d532697a5512''',
+]
